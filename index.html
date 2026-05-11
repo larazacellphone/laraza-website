@@ -459,51 +459,7 @@
     font-weight: 600;
   }
 
-  /* ── RUBRIC ── */
-  .rubric-section { background: var(--offwhite); padding: 80px 5%; }
-  .rubric-section .section-title { color: var(--navy); }
-  .rubric-outer { background: var(--white); border-radius: 10px; border: 1px solid #e8e0d0; padding: 32px; margin-top: 40px; }
-  .rubric-total-bar {
-    display: flex; align-items: center; gap: 16px;
-    background: var(--navy); border-radius: 8px; padding: 16px 24px; margin-bottom: 28px;
-  }
-  .rubric-total-label { font-size: 13px; color: var(--gray); }
-  .rubric-total-score { font-size: 28px; font-weight: 700; color: var(--gold); font-family: 'Playfair Display', serif; }
-  .rubric-total-max { font-size: 13px; color: var(--gray); margin-top: 2px; }
-  .rubric-grade-badge { margin-left: auto; padding: 8px 18px; border-radius: 6px; font-size: 14px; font-weight: 700; background: rgba(240,180,41,0.15); color: var(--gold); border: 1px solid rgba(240,180,41,0.3); }
-  .rubric-progress-wrap { flex: 1; background: rgba(255,255,255,0.1); border-radius: 4px; height: 6px; overflow: hidden; margin-top: 6px; }
-  .rubric-progress-fill { height: 100%; border-radius: 4px; transition: width 0.3s; background: var(--gold); }
-  .rubric-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  .rubric-table th { font-size: 11px; font-weight: 600; color: var(--navy); text-align: left; padding: 8px 10px; border-bottom: 2px solid var(--gold); letter-spacing: 1px; text-transform: uppercase; background: #fdf9f0; }
-  .rubric-table td { padding: 12px 10px; border-bottom: 1px solid #e8e0d0; vertical-align: top; }
-  .rubric-crit-name { font-weight: 700; color: var(--navy); font-size: 13px; font-family: 'Playfair Display', serif; }
-  .rubric-crit-desc { font-size: 11px; color: #6a7a8a; margin-top: 2px; line-height: 1.4; }
-  .rubric-crit-weight { font-size: 11px; color: var(--gold2); margin-top: 4px; font-weight: 600; }
-  .rubric-level-btn {
-    border: 1px solid #ddd; background: var(--white); border-radius: 6px;
-    padding: 7px 10px; cursor: pointer; font-size: 11px; color: #6a7a8a;
-    width: 100%; text-align: left; transition: background 0.15s, border-color 0.15s;
-    font-family: 'Source Sans 3', sans-serif; line-height: 1.3;
-  }
-  .rubric-level-btn:hover { background: #fdf9f0; border-color: var(--gold); }
-  .rubric-level-btn.sel-4 { background: #eaf6e9; border-color: #3a7d44; color: #1e4d28; }
-  .rubric-level-btn.sel-3 { background: #e6f0fb; border-color: #2a6ab5; color: #0c3a6e; }
-  .rubric-level-btn.sel-2 { background: #fdf3e3; border-color: #c07a00; color: #7a4d00; }
-  .rubric-level-btn.sel-1 { background: #fdeaea; border-color: var(--red); color: #7a1a1a; }
-  .rubric-level-name { font-weight: 700; font-size: 11px; }
-  .rubric-level-desc { font-size: 10px; margin-top: 2px; line-height: 1.3; }
-  .rubric-score-cell { text-align: center; vertical-align: middle; }
-  .rubric-score-val { font-size: 20px; font-weight: 700; color: #aaa; font-family: 'Playfair Display', serif; }
-  .rubric-score-max { font-size: 10px; color: #aaa; }
-  .rubric-notes { width: 100%; font-size: 12px; border: 1px solid #ddd; border-radius: 6px; padding: 7px 9px; color: var(--navy); background: var(--white); resize: vertical; min-height: 44px; font-family: 'Source Sans 3', sans-serif; }
-  .rubric-action-row { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
-  .rubric-btn { background: transparent; border: 1px solid #ddd; border-radius: 6px; padding: 9px 18px; cursor: pointer; font-size: 13px; font-family: 'Source Sans 3', sans-serif; color: var(--navy); transition: background 0.15s, border-color 0.15s; }
-  .rubric-btn:hover { background: #fdf9f0; border-color: var(--gold); }
-  .rubric-btn-gold { background: var(--gold); border-color: var(--gold); color: var(--navy); font-weight: 700; }
-  .rubric-btn-gold:hover { background: var(--gold2); border-color: var(--gold2); }
-  .rubric-feedback-box { margin-top: 20px; background: var(--navy); border-radius: 8px; padding: 20px 24px; display: none; }
-  .rubric-feedback-box h4 { color: var(--gold); font-family: 'Playfair Display', serif; margin-bottom: 10px; }
-  .rubric-feedback-text { color: rgba(255,255,255,0.85); font-size: 13px; line-height: 1.7; white-space: pre-wrap; }
+ 
 
   /* ── RESPONSIVE ── */
   @media (max-width: 700px) {
@@ -524,7 +480,6 @@
     <li><a href="#brands">Brands</a></li>
     <li><a href="#why">Why Us</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="#rubric">Rubric</a></li>
   </ul>
   <a href="tel:9452436946" class="nav-phone">📞 (945) 243-6946</a>
 </nav>
@@ -765,152 +720,6 @@
     <a href="https://www.google.com/maps/search/La+Raza+Cellphone+Repair+Arlington+TX" target="_blank" class="map-link" style="background:transparent; border:1px solid rgba(240,180,41,0.4); color:var(--gold); margin-top:4px;">⭐ Leave Us a Review</a>
   </div>
 </section>
-
-<!-- RUBRIC -->
-<section class="rubric-section" id="rubric">
-  <div class="section-head">
-    <div class="section-label">Assessment tool</div>
-    <h2 class="section-title">Business &amp; Marketing Rubric</h2>
-    <p class="section-desc">Interactive scoring rubric for college/university business and marketing assignments. Click a performance level for each criterion to calculate the total score.</p>
-  </div>
-
-  <div class="rubric-outer">
-    <div class="rubric-total-bar">
-      <div>
-        <div class="rubric-total-label">Total score</div>
-        <div style="display:flex;align-items:baseline;gap:6px;">
-          <span class="rubric-total-score" id="r-total">—</span>
-          <span class="rubric-total-max" id="r-max">/ 100 pts</span>
-        </div>
-        <div class="rubric-progress-wrap" style="width:200px;">
-          <div class="rubric-progress-fill" id="r-progress" style="width:0%;"></div>
-        </div>
-      </div>
-      <div class="rubric-grade-badge" id="r-grade">Not scored</div>
-    </div>
-
-    <table class="rubric-table" id="r-table">
-      <thead>
-        <tr>
-          <th style="width:17%;">Criterion</th>
-          <th style="width:13%;text-align:center;">Excellent (4)</th>
-          <th style="width:13%;text-align:center;">Proficient (3)</th>
-          <th style="width:13%;text-align:center;">Developing (2)</th>
-          <th style="width:13%;text-align:center;">Beginning (1)</th>
-          <th style="width:9%;text-align:center;">Score</th>
-          <th style="width:22%;">Notes</th>
-        </tr>
-      </thead>
-      <tbody id="r-body"></tbody>
-    </table>
-
-    <div class="rubric-action-row">
-      <button class="rubric-btn" onclick="rReset()">Reset scores</button>
-      <button class="rubric-btn rubric-btn-gold" onclick="rPrint()">Print / Export PDF</button>
-    </div>
-
-    <div class="rubric-feedback-box" id="r-feedback-box">
-      <h4>Score Summary</h4>
-      <div class="rubric-feedback-text" id="r-feedback-text"></div>
-    </div>
-  </div>
-</section>
-
-<script>
-(function(){
-  var criteria = [
-    { id:'market', name:'Market analysis', desc:'Understanding of target market, competition & environment', weight:20,
-      levels:{ 4:{label:'Excellent',desc:'Thorough, data-driven analysis with clear insights and segmentation'}, 3:{label:'Proficient',desc:'Solid analysis with minor gaps; key segments identified'}, 2:{label:'Developing',desc:'Basic analysis; limited use of data or competitive context'}, 1:{label:'Beginning',desc:'Superficial or missing; no evidence of research'} }},
-    { id:'strategy', name:'Marketing strategy', desc:'Clarity, alignment & feasibility of the marketing plan', weight:25,
-      levels:{ 4:{label:'Excellent',desc:'Well-defined, integrated strategy with measurable goals and clear rationale'}, 3:{label:'Proficient',desc:'Logical strategy with achievable goals; some gaps in integration'}, 2:{label:'Developing',desc:'Strategy present but vague or inconsistently applied'}, 1:{label:'Beginning',desc:'Little or no cohesive strategy evident'} }},
-    { id:'mix', name:'Marketing mix (4Ps)', desc:'Product, Price, Place, Promotion — depth and coherence', weight:20,
-      levels:{ 4:{label:'Excellent',desc:'All 4Ps addressed thoroughly with justified decisions and strategic alignment'}, 3:{label:'Proficient',desc:'All 4Ps covered; one or two areas lack depth or justification'}, 2:{label:'Developing',desc:'Incomplete coverage; weak justification across elements'}, 1:{label:'Beginning',desc:'One or more Ps missing; minimal analysis'} }},
-    { id:'data', name:'Use of evidence & data', desc:'Quality and relevance of sources; data-informed decisions', weight:15,
-      levels:{ 4:{label:'Excellent',desc:'Strong use of credible, current sources integrated throughout'}, 3:{label:'Proficient',desc:'Adequate sources; mostly relevant with minor citation issues'}, 2:{label:'Developing',desc:'Limited sources; some claims unsupported'}, 1:{label:'Beginning',desc:'Minimal or poor-quality evidence; major gaps'} }},
-    { id:'critical', name:'Critical thinking', desc:'Insight, originality and quality of recommendations', weight:10,
-      levels:{ 4:{label:'Excellent',desc:'Original insights; recommendations grounded in analysis with strong justification'}, 3:{label:'Proficient',desc:'Thoughtful recommendations; some reliance on obvious conclusions'}, 2:{label:'Developing',desc:'Surface-level thinking; recommendations not well supported'}, 1:{label:'Beginning',desc:'Little evidence of critical analysis or original thought'} }},
-    { id:'comm', name:'Communication & presentation', desc:'Clarity, structure, professional tone and visual quality', weight:10,
-      levels:{ 4:{label:'Excellent',desc:'Polished, professional, clear and well-organized throughout'}, 3:{label:'Proficient',desc:'Generally clear; minor issues with flow or formatting'}, 2:{label:'Developing',desc:'Some clarity issues; structure inconsistent'}, 1:{label:'Beginning',desc:'Difficult to follow; significant presentation weaknesses'} }}
-  ];
-  var scores = {}, notes = {};
-
-  function build(){
-    var tbody = document.getElementById('r-body');
-    tbody.innerHTML = '';
-    criteria.forEach(function(c){
-      var tr = document.createElement('tr');
-      tr.innerHTML =
-        '<td><div class="rubric-crit-name">'+c.name+'</div><div class="rubric-crit-desc">'+c.desc+'</div><div class="rubric-crit-weight">'+c.weight+' pts</div></td>' +
-        [4,3,2,1].map(function(l){ return '<td style="text-align:center;"><button class="rubric-level-btn" id="rb-'+c.id+'-'+l+'" onclick="rSelect(\''+c.id+'\','+l+')"><div class="rubric-level-name">'+c.levels[l].label+'</div><div class="rubric-level-desc">'+c.levels[l].desc+'</div></button></td>'; }).join('') +
-        '<td class="rubric-score-cell"><div class="rubric-score-val" id="rs-'+c.id+'">—</div><div class="rubric-score-max">/ '+c.weight+'</div></td>' +
-        '<td><textarea class="rubric-notes" placeholder="Notes..." onchange="rNotes(\''+c.id+'\',this.value)" id="rn-'+c.id+'"></textarea></td>';
-      tbody.appendChild(tr);
-    });
-  }
-
-  window.rSelect = function(id, level){
-    scores[id] = level;
-    [4,3,2,1].forEach(function(l){
-      var btn = document.getElementById('rb-'+id+'-'+l);
-      btn.className = 'rubric-level-btn' + (l===level ? ' sel-'+level : '');
-    });
-    var c = criteria.find(function(x){ return x.id===id; });
-    var pts = Math.round((level/4)*c.weight);
-    var el = document.getElementById('rs-'+id);
-    el.textContent = pts;
-    el.style.color = level===4?'#3a7d44':level===3?'#2a6ab5':level===2?'#c07a00':'#cc2936';
-    updateTotal();
-  };
-
-  window.rNotes = function(id, val){ notes[id] = val; };
-
-  function updateTotal(){
-    var scored = criteria.filter(function(c){ return scores[c.id]!==undefined; });
-    if(!scored.length){
-      document.getElementById('r-total').textContent='—';
-      document.getElementById('r-grade').textContent='Not scored';
-      document.getElementById('r-grade').style.color='var(--gold)';
-      document.getElementById('r-progress').style.width='0%';
-      hideFeedback(); return;
-    }
-    var total = criteria.reduce(function(sum,c){ return scores[c.id]===undefined?sum:sum+Math.round((scores[c.id]/4)*c.weight); },0);
-    var max = criteria.reduce(function(sum,c){ return sum+c.weight; },0);
-    document.getElementById('r-total').textContent = total;
-    document.getElementById('r-max').textContent = '/ '+max+' pts';
-    var pct = Math.round((total/max)*100);
-    document.getElementById('r-progress').style.width = pct+'%';
-    var grade = pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';
-    document.getElementById('r-grade').textContent = grade+' · '+pct+'%';
-    if(scored.length === criteria.length) showFeedback(total, max, pct, grade);
-  }
-
-  function showFeedback(total, max, pct, grade){
-    var lines = criteria.map(function(c){
-      var l = scores[c.id];
-      var pts = Math.round((l/4)*c.weight);
-      return c.name+': '+c.levels[l].label+' ('+pts+'/'+c.weight+' pts)'+(notes[c.id]?' — '+notes[c.id]:'');
-    });
-    document.getElementById('r-feedback-text').textContent =
-      'Grade: '+grade+' ('+pct+'%) — '+total+'/'+max+' pts\n\n'+lines.join('\n');
-    document.getElementById('r-feedback-box').style.display='block';
-  }
-
-  function hideFeedback(){ document.getElementById('r-feedback-box').style.display='none'; }
-
-  window.rReset = function(){
-    scores={}; notes={};
-    build();
-    document.getElementById('r-total').textContent='—';
-    document.getElementById('r-grade').textContent='Not scored';
-    document.getElementById('r-progress').style.width='0%';
-    hideFeedback();
-  };
-
-  window.rPrint = function(){ window.print(); };
-
-  build();
-})();
-</script>
 
 <!-- CTA -->
 <section class="cta-section">
